@@ -20,7 +20,7 @@
 Name:          Alex Vyas
 Role:          B.Tech CSE (AI & ML) @ GLA University
 Location:      India
-Current Focus: Artificial Intelligence, Machine Learning, Neural Networks,  DSA 
+Current Focus: Artificial Intelligence, Machine Learning, Neural Networks, DSA 
 ```
 
 I'm a 3rd-year CSE (AI/ML) student. I build end-to-end ML systems — from EDA and feature engineering to model deployment — with a focus on explainability, real-world data problems, and shipping things that actually work.
